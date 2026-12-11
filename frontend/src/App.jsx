@@ -32,7 +32,7 @@ export default function App() {
         <header className="h-16 border-b border-[#1f2937] flex items-center justify-between px-6 bg-[#0a0f1e]/80 backdrop-blur-sm sticky top-0 z-10">
           <div>
             <h2 className="text-white font-semibold text-sm">Loan Officer Dashboard</h2>
-            <p className="text-gray-500 text-xs">NABARD · Elimination Round · GFF 2026</p>
+            <p className="text-gray-500 text-xs">AI Cash Flow &amp; Credit Risk Oracle · Rural Finance</p>
           </div>
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-2 bg-[#111827] border border-[#1f2937] rounded-xl px-3 py-2">

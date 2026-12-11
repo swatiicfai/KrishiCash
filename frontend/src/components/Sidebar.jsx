@@ -20,7 +20,7 @@ export default function Sidebar() {
           </div>
           <div>
             <h1 className="text-white font-bold text-lg leading-none">KrishiCash</h1>
-            <p className="text-green-500 text-xs mt-0.5">by NABARD AI</p>
+            <p className="text-green-500 text-xs mt-0.5">Agri-Credit AI Oracle</p>
           </div>
         </div>
       </div>
@@ -45,8 +45,8 @@ export default function Sidebar() {
       {/* Bottom info */}
       <div className="p-4 border-t border-[#1f2937]">
         <div className="bg-green-900/20 border border-green-800/30 rounded-xl p-3">
-          <p className="text-green-400 text-xs font-semibold">NABARD Hackathon</p>
-          <p className="text-gray-500 text-xs mt-1">GFF 2026 · AI for Rural Finance</p>
+          <p className="text-green-400 text-xs font-semibold">Dolphin Tank India</p>
+          <p className="text-gray-500 text-xs mt-1">SIH 2026 · Rural Financial Inclusion</p>
         </div>
       </div>
     </aside>

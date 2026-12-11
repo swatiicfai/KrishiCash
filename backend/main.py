@@ -11,7 +11,7 @@ Real-world data signals integrated:
   - Historical repayment behaviour
 
 Author: Team KrishiCash
-Hackathon: NABARD Hackathon @ GFF 2026
+Program: Dolphin Tank India · Social Impact Hackathon 2026
 """
 
 from fastapi import FastAPI, HTTPException
@@ -182,7 +182,7 @@ def forecast_cashflow(req: PredictionRequest, risk_score: int) -> list[MonthlyFo
 
 @app.get("/", tags=["Health"])
 def root():
-    return {"status": "ok", "service": "KrishiCash API v1.0", "hackathon": "NABARD @ GFF 2026"}
+    return {"status": "ok", "service": "KrishiCash API v1.0", "program": "Dolphin Tank India · SIH 2026"}
 
 
 @app.get("/health", tags=["Health"])
